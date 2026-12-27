@@ -1,0 +1,15 @@
+PyAutoGUI
+beautifulsoup4
+requests
+lxml
+Pillow
+playsound
+gTTS
+SpeechRecognition
+psutil
+keyboard
+speedtest-cli
+pyjokes
+AppOpener
+pywhatkit
+wikipedia
